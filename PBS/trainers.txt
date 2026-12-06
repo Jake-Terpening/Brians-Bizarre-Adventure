@@ -311,7 +311,7 @@ Pokemon = DWEBBLE,4
 [POKEMONTRAINER_Ali,Ali,1]
 LoseText = Very nice, very nice!
 Pokemon = ARON, 9
-    Moves = TACKLE, HARDEN, MUDSLAP, METALCLAW
+    Moves = TACKLE,HARDEN,MUDSLAP,METALCLAW
 	Gender = male
     AbilityIndex = 0
 	Item = ORANBERRY
@@ -325,9 +325,9 @@ Pokemon = AXEW, 9
 	IVS = 31,31,31,31,31,31
 	EVS = 128,252,0,0,0,128
 Pokemon = MAWILE, 10
-    Moves = BITE, FIREFANG, ICEFANG, THUNDERFANG
-	Gender = male
-    AbilityIndex = 0
+    Moves = ASTONISH,GROWL,VISEGRIP,BITE
+	Gender = female
+    AbilityIndex = 1
 	Item = ORANBERRY
 	IVS = 31,31,31,31,31,31
 	EVS = 252,0,128,0,128,0
@@ -2038,3 +2038,30 @@ LoseText = My aura...
 Pokemon = LUCARIO,54
     Moves = AURASPHERE
     AbilityIndex = 0
+#-------------------------------
+#------------------------------- COLDCAP TOWN											
+#-------------------------------
+[COOLTRAINER_M,Voyboy,1]
+LoseText = Better to be turned back now than on mile 1000 I guess...
+Pokemon = BOLDORE,51
+    Moves = SMACKDOWN,BULLDOZE,SANDSTORM,HEADBUTT
+	AbilityIndex = 0
+Pokemon = GRAVELER,51
+    Moves = ROCKTHROW,MAGNITUDE,DEFENSECURL,ROLLOUT
+	AbilityIndex = 1
+Pokemon = LAIRON,51
+    Moves = ROCKTOMB,DIG,METALCLAW,TAKEDOWN
+	AbilityIndex = 0
+#-------------------------------
+[ELITEFOUR_Lorelei,Lorelei,1]
+LoseText = Better to be turned back now than on mile 1000 I guess...
+Pokemon = BOLDORE,51
+    Moves = SMACKDOWN,BULLDOZE,SANDSTORM,HEADBUTT
+	AbilityIndex = 0
+Pokemon = GRAVELER,51
+    Moves = ROCKTHROW,MAGNITUDE,DEFENSECURL,ROLLOUT
+	AbilityIndex = 1
+Pokemon = LAIRON,51
+    Moves = ROCKTOMB,DIG,METALCLAW,TAKEDOWN
+	AbilityIndex = 0
+#-------------------------------

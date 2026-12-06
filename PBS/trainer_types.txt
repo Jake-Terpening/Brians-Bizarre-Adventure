@@ -570,6 +570,12 @@ BaseMoney = 100
 BattleBGM = Battle Elite
 VictoryBGM = Battle victory leader
 #-------------------------------
+[POKEMONTRAINER_Lorelei]
+Name = Pokemon Trainer
+Gender = Female
+BaseMoney = 16
+SkillLevel = 32
+#-------------------------------
 [ELITEFOUR_Bruno]
 Name = Elite Four
 Gender = Male
