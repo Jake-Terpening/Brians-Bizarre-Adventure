@@ -3,14 +3,14 @@
 [0]
 StartMoney = 3000
 StartItemStorage = POTION
-Home = 3,7,5,8
-StorageCreator = Bill
-WildBattleBGM = Battle wild
-TrainerBattleBGM = Battle trainer
-WildVictoryBGM = Battle victory wild
-TrainerVictoryBGM = Battle victory trainer
-SurfBGM = Surfing
-BicycleBGM = Bicycle
+Home = 79,32,15,2
+StorageCreator = Ali
+WildBattleBGM = ORAS 008 Battle! (Wild Pokemon)
+TrainerBattleBGM = ORAS 017 Battle! (Trainer Battle)
+WildVictoryBGM = ORAS 009 Victory! (Wild Pokemon)
+TrainerVictoryBGM = ORAS 018 Victory! (Trainer Battle)
+SurfBGM = ORAS 052 Surf
+BicycleBGM = ORAS 035 Cycling
 #-------------------------------
 [1]
 TrainerType = POKEMONTRAINER_Red
