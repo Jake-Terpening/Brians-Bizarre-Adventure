@@ -25,7 +25,7 @@ VictoryBGM = ORAS 049 Victory! (Gym Leader)
 SkillLevel = 200
 #-------------------------------
 [SCIENTIST_Ali]
-Name = Pokémon Trainer
+Name = SCIENTIST
 Gender = Male
 BaseMoney = 64
 BattleBGM = ORAS 062 Battle! (Brendan-May)

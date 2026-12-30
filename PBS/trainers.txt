@@ -308,7 +308,7 @@ Pokemon = DWEBBLE,4
 #-------------------------------
 #-------------------------------HIGHTIDE TOWN
 #-------------------------------
-[POKEMONTRAINER_Ali,Ali,1]
+[SCIENTIST_Ali,Ali,1]
 LoseText = Very nice, very nice!
 Pokemon = ARON, 9
     Moves = TACKLE,HARDEN,MUDSLAP,METALCLAW
@@ -2065,3 +2065,21 @@ Pokemon = LAIRON,51
     Moves = ROCKTOMB,DIG,METALCLAW,TAKEDOWN
 	AbilityIndex = 0
 #-------------------------------
+
+#-------------------------------
+#------------------------------- TEEMPLE OF FORBIDDEN ARTS											
+#-------------------------------
+[ASSMANCER,PAUL,1]
+LoseText = I've been injured!
+Pokemon = KRABBY,10
+    Moves = VISEGRIP,LEER
+    AbilityIndex = 0
+	IVS = 31,31,31,31,31,31
+Pokemon = KRABBY,10
+    Moves = VISEGRIP,LEER
+    AbilityIndex = 0
+	IVS = 31,31,31,31,31,31
+Pokemon = DROWZEE,11
+    Moves = HYPNOSIS,POUND
+    AbilityIndex = 0
+	IVS = 31,31,31,31,31,31

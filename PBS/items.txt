@@ -4536,8 +4536,8 @@ Price = 3000
 BPPrice = 32
 FieldUse = TM
 Flags = Fling_10
-Move = ATTRACT
-Description = If it is the opposite gender of the user, the target becomes infatuated and less likely to attack.
+Move = TICKLE
+Description = The user tickles the target into laughing, reducing its Attack and Defense stats.
 #-------------------------------
 [TM46]
 Name = TM46
